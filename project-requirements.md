@@ -1,5 +1,8 @@
 # One-page sheet: MVP2 “Trans-aware Measurements” (developer handoff)
 
+## Source
+ * https://chatgpt.com/share/69825b6a-51c8-8011-baef-851f45e2668e
+
 ## Product name
 
 Trans-aware Measurement Kit (working title)
